@@ -1,7 +1,7 @@
-document.getElementById('gen').addEventListener('click', () => {
-  const output = document.getElementById('output');
-  output.textContent = 'Generating...';
+document.getElementById('generateBtn').addEventListener('click', () => {
+  const content = document.getElementById('content');
+  content.textContent = 'Generating...';
   setTimeout(() => {
-    output.textContent = 'AI-generated content goes here!';
+    content.textContent = 'AI-generated content goes here!';
   }, 1000);
 });
