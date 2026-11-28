@@ -1,16 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-<meta charset="UTF-8">
-<title>AI Content Generator</title>
-<link rel="stylesheet" href="styles.css">
+    <title>AI Content Generator</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        button { padding: 10px 20px; background: #007BFF; color: white; border: none; cursor: pointer; }
+        #content { margin-top: 20px; font-size: 1.2em; }
+    </style>
 </head>
 <body>
-<h1>AI Content Generator</h1>
-<p>Generate unique, high-quality content in seconds with our advanced AI technology. Perfect for blogs, articles, and more.</p>
-<button id="gen">Generate</button>
-<div id="output"></div>
-<footer>© 2023 AI Content Generator</footer>
-<script src="app.js"></script>
+    <div class="container">
+        <h1>AI Content Generator</h1>
+        <p id="content">Click the button to generate content.</p>
+        <button id="generateBtn">Generate Content</button>
+    </div>
+    <script>
+        document.getElementById('generateBtn').addEventListener('click', function() {
+            document.getElementById('content').textContent = "This is AI-generated content! (Demo)";
+        });
+    </script>
 </body>
 </html>
